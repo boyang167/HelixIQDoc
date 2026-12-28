@@ -1,0 +1,21 @@
+{
+  "name": "helixiq-doc",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HelixIQ 用户使用手册 · 文档站",
+  "scripts": {
+    "test:guide": "node --test scripts/guide-chapters.test.mjs",
+    "test:homepage": "node --test scripts/homepage.test.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "katex": "^0.19.1",
+    "marked": "^15.0.0",
+    "mermaid": "^12.2.0"
+  }
+}

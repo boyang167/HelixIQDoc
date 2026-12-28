@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+.worktrees/
+docs/
+.tmp-capture/
+.DS_Store
+*.log

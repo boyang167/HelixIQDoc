@@ -1,0 +1,189 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getGuideChapters, getGuideOutline, chapterNumberLabel } from '../lib/guide';
+
+const allChapters = await getGuideChapters();
+const chapters = await getGuideOutline();
+const preface = allChapters.find((chapter) => chapter.number === 0);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const firstChapter = chapters[0];
+
+const consoles = [
+  { index: '01', name: '研发决策工作台', path: '/overview', meta: '项目 · 分子 · 分析 · 报告', tone: 'cyan' },
+  { index: '02', name: '算法质量中心', path: '/quality', meta: '样本 · 数据集 · 审核', tone: 'blue' },
+  { index: '03', name: '平台运营', path: '/operations', meta: '用户 · 工作区 · 授权 · 审计', tone: 'violet' },
+];
+
+const capabilities = [
+  { icon: '◇', name: '不可变分子版本', detail: '序列与拷贝数定稿后只追加' },
+  { icon: '▷', name: '候选评估', detail: '注释、结构规则与可开发性' },
+  { icon: '◎', name: '可复核报告', detail: '绑定输入、方法、版本与限制' },
+  { icon: '▦', name: '工作流编排', detail: '发布、采用、审核门禁与运行' },
+  { icon: '⌘', name: '质量样本库', detail: '登记、核验与数据集冻结' },
+  { icon: '⌗', name: '权限与审计', detail: '项目角色、工作区与运营授权' },
+];
+
+const groupDefinitions = [
+  { index: '01', title: '快速入门', description: '先理解产品边界，再完成首次登录与工作台巡检。', from: 1, to: 3 },
+  { index: '02', title: '分子与分析', description: '从项目、分子版本走到分析运行与结果阅读。', from: 4, to: 7 },
+  { index: '03', title: '流程与质量', description: '覆盖工作流、报告、算法目录与质量中心。', from: 8, to: 11 },
+  { index: '04', title: '管理与参考', description: '工作区、平台运营、排障与术语速查。', from: 12, to: 16 },
+];
+
+const chapterGroups = groupDefinitions.map((group) => ({
+  ...group,
+  chapters: chapters.filter((chapter) => chapter.number >= group.from && chapter.number <= group.to),
+}));
+---
+<BaseLayout title="HelixIQ 用户使用手册">
+  <div class="home" data-home="premium">
+    <section class="home-hero">
+      <div class="home-hero__grid" aria-hidden="true"></div>
+      <div class="home-hero__glow home-hero__glow--one" aria-hidden="true"></div>
+      <div class="home-hero__glow home-hero__glow--two" aria-hidden="true"></div>
+
+      <div class="wrap home-hero__inner">
+        <div class="home-hero__copy">
+          <div class="home-kicker">
+            <span class="home-kicker__pulse" aria-hidden="true"></span>
+            HelixIQ · Documentation
+          </div>
+          <h1>从分子版本到报告，<br /><span>把每一次分析讲清楚。</span></h1>
+          <p class="home-hero__lead">
+            以真实界面为依据，把入口、字段、状态、权限和科学限制放在同一条阅读路径中。
+          </p>
+
+          <div class="home-hero__actions">
+            <a class="home-button home-button--primary" href={firstChapter ? firstChapter.href : `${base}/`}>
+              <span>开始阅读</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="home-button home-button--ghost" href={`${base}/guide/02-quick-start/`}>十分钟快速开始</a>
+          </div>
+
+          <div class="home-stats" aria-label="手册数据">
+            <div><strong>{chapters.length}</strong><span>完整章节</span></div>
+            <div><strong>03</strong><span>产品入口</span></div>
+            <div><strong>19</strong><span>分析模块</span></div>
+          </div>
+
+          {
+            preface && (
+              <p class="home-preface">
+                <a href={preface.href}>阅读手册说明</a>
+                <span aria-hidden="true">·</span>
+                <span>持续按当前产品界面更新</span>
+              </p>
+            )
+          }
+        </div>
+
+        <aside class="platform-map" data-platform-map aria-label="HelixIQ 产品能力地图">
+          <div class="platform-map__header">
+            <div>
+              <span class="platform-map__eyebrow">Product map</span>
+              <h2>HelixIQ Workbench</h2>
+            </div>
+            <span class="platform-map__status"><i aria-hidden="true"></i> Guide online</span>
+          </div>
+
+          <div class="platform-map__core">
+            <span class="platform-map__orbit platform-map__orbit--outer" aria-hidden="true"></span>
+            <span class="platform-map__orbit platform-map__orbit--inner" aria-hidden="true"></span>
+            <span class="platform-map__mark" aria-hidden="true">H</span>
+            <div>
+              <strong>分子智能平台</strong>
+              <span>Version · Analysis · Report</span>
+            </div>
+          </div>
+
+          <div class="platform-map__stack">
+            {
+              consoles.map((item) => (
+                <div class={`platform-node platform-node--${item.tone}`}>
+                  <span class="platform-node__index">{item.index}</span>
+                  <div>
+                    <strong>{item.name}</strong>
+                    <span>{item.meta}</span>
+                  </div>
+                  <code>{item.path}</code>
+                </div>
+              ))
+            }
+          </div>
+
+          <div class="platform-map__footer">
+            <span><i class="signal signal--cyan" aria-hidden="true"></i>研发决策</span>
+            <span><i class="signal signal--blue" aria-hidden="true"></i>算法质量</span>
+            <span><i class="signal signal--violet" aria-hidden="true"></i>平台运营</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="capability-band wrap" data-capability-band aria-label="核心能力">
+      {
+        capabilities.map((item) => (
+          <div class="capability">
+            <span class="capability__icon" aria-hidden="true">{item.icon}</span>
+            <div>
+              <strong>{item.name}</strong>
+              <span>{item.detail}</span>
+            </div>
+          </div>
+        ))
+      }
+    </section>
+
+    <section class="home-chapters wrap" id="chapters">
+      <div class="home-section-head">
+        <div>
+          <p class="eyebrow">Reading paths</p>
+          <h2>沿着任务路径阅读</h2>
+        </div>
+        <p>共 {chapters.length} 章，从第一次登录到平台运营。</p>
+      </div>
+
+      <div class="chapter-groups">
+        {
+          chapterGroups.map((group) => (
+            <section class="chapter-group">
+              <header class="chapter-group__header">
+                <span>{group.index}</span>
+                <div>
+                  <h3>{group.title}</h3>
+                  <p>{group.description}</p>
+                </div>
+              </header>
+
+              <div class="chapter-group__grid">
+                {
+                  group.chapters.map((chapter) => {
+                    const featured = chapter.number === 7;
+                    return (
+                      <a
+                        class:list={['chapter-card', { 'chapter-card--featured': featured }]}
+                        href={chapter.href}
+                        data-chapter-card
+                        data-featured-chapter={featured ? '07' : undefined}
+                      >
+                        <div class="chapter-card__top">
+                          <span class="chapter-card__num">{chapterNumberLabel(chapter.number)}</span>
+                          {featured && <span class="chapter-card__badge">Featured · 结果怎么读</span>}
+                          <span class="chapter-card__icon" aria-hidden="true">{chapter.icon}</span>
+                        </div>
+                        <span class="chapter-card__title">{chapter.title}</span>
+                        <p class="chapter-card__desc">{chapter.description}</p>
+                        <span class="chapter-card__link">阅读本章 <i aria-hidden="true">→</i></span>
+                      </a>
+                    );
+                  })
+                }
+              </div>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+</BaseLayout>

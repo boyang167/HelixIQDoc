@@ -1,0 +1,18 @@
+export const CHAPTER_META = [
+  { slug: '01-overview', icon: '◈', description: '从产品边界、双应用到角色权限，先判断当前任务该进哪个入口。' },
+  { slug: '02-quick-start', icon: '▸', description: '从登录、选择工作区到完成一次候选评估，走通第一条使用路径。' },
+  { slug: '03-workbench', icon: '⌂', description: '认识工作台、侧栏导航、应用切换和日常巡检动作。' },
+  { slug: '04-projects', icon: '⌁', description: '创建项目、邀请成员、配置分析与工作流采用。' },
+  { slug: '05-molecules', icon: '◇', description: '建档、FASTA 导入、手工录入、版本追加与从参考样本建档。' },
+  { slug: '06-analysis', icon: '▷', description: '发起分析、查看任务中心、理解排队与运行状态。' },
+  { slug: '07-results', icon: '◎', description: '阅读序列、结构、可开发性、证据与限制，正确引用结果。' },
+  { slug: '08-workflows', icon: '▦', description: '工作流库、模板、草稿、发布、项目采用与批次入口。' },
+  { slug: '09-reports', icon: '▤', description: '归档报告、阅读原件、审核修订与导出。' },
+  { slug: '10-algorithms', icon: '⬡', description: '算法中心目录、成熟度、按需模块与适用边界。' },
+  { slug: '11-quality', icon: '⌘', description: '样本管理、FASTA、审核、修订、数据集校验与冻结。' },
+  { slug: '12-workspace', icon: '⚙', description: '工作区切换、成员邀请、个人设置与语言。' },
+  { slug: '13-operations', icon: '⌗', description: '平台运营：用户、工作区、限时查阅授权与审计。' },
+  { slug: '14-faq', icon: '?', description: '使用过程中最常见的疑问与排查路径。' },
+  { slug: '15-glossary', icon: '≡', description: '产品术语与概念速查。' },
+  { slug: '16-appendix', icon: '⊞', description: '路由索引、状态枚举与需要管理员确认的提示。' },
+];
