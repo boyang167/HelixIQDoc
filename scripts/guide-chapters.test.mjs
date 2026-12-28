@@ -19,3 +19,16 @@ test('前言加 16 章齐全，slug 与元数据一致', () => {
     assert.match(text, new RegExp(`slug: "${meta.slug}"`));
   }
 });
+
+test('前言和每一章都引用真实截图，且图片文件存在', () => {
+  const files = fs.readdirSync(guideDir).filter((name) => name.endsWith('.md')).sort();
+  const imageDir = path.join(root, 'public', 'guide-images');
+  for (const file of files) {
+    const text = fs.readFileSync(path.join(guideDir, file), 'utf8');
+    const refs = [...text.matchAll(/!\[[^\]]*\]\(\/guide-images\/([^)]+)\)/g)].map((match) => match[1]);
+    assert.ok(refs.length > 0, `${file} 缺少截图`);
+    for (const name of refs) {
+      assert.ok(fs.existsSync(path.join(imageDir, name)), `${file} 引用了不存在的图片 ${name}`);
+    }
+  }
+});
