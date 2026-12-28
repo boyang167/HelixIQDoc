@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="平台运营：用户、工作区、限时查阅授权与审计。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>平台运营 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 13 · 平台运营 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/13-operations/" aria-current="page"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 13 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 13 </p> <h1>13. 平台运营</h1> <p>平台运营：用户、工作区、限时查阅授权与审计。</p> </header> <div class="prose"><p>本章面向平台运营者。运营入口默认不读取项目科学数据。需要进入某个工作区时，使用限时查阅授权。</p>
+<p>本地开发种子账号 <code>admin</code> 同时具备平台运营者身份。生产环境由现有运营者授予该身份。</p>
+<h2 id="阅读路径与任务地图">阅读路径与任务地图</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你要做什么</th>
+<th>优先阅读</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>发放账号</td>
+<td>13.2</td>
+<td>对方能用新账号登录</td>
+</tr>
+<tr>
+<td>建立研发空间</td>
+<td>13.3</td>
+<td>工作区已创建，初始管理员可进入</td>
+</tr>
+<tr>
+<td>临时查阅工作区</td>
+<td>13.4</td>
+<td>授权在有效期内，到期后失效</td>
+</tr>
+<tr>
+<td>追查操作</td>
+<td>13.5</td>
+<td>能在审计中找到对应动作</td>
+</tr>
+</tbody></table></div>
+<h2 id="131-运营概览">13.1 运营概览</h2>
+<p>路径：<code>/operations</code>。页面标题「运营概览」。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>卡片</th>
+<th>进入</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>用户</td>
+<td><code>/operations/users</code></td>
+</tr>
+<tr>
+<td>工作区</td>
+<td><code>/operations/workspaces</code></td>
+</tr>
+<tr>
+<td>我的查阅授权（含历史）</td>
+<td><code>/operations/grants</code></td>
+</tr>
+<tr>
+<td>最近审计活动</td>
+<td><code>/operations/audit</code></td>
+</tr>
+</tbody></table></div>
+<p>用户数超过 100、授权数超过 50 时，概览只显示下限，并提示「仅显示下限」。完整列表到对应页面查看。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/31-operations.png" alt="运营概览"></figure>
+<p><em>运营概览汇总用户、工作区和查阅授权数量，并列出最近审计活动。</em></p>
+<h2 id="132-用户管理">13.2 用户管理</h2>
+<p>路径：<code>/operations/users</code>。</p>
+<p>运营者可以：</p>
+<ul>
+<li>创建用户；</li>
+<li>停用或恢复账号；</li>
+<li>重设密码；</li>
+<li>吊销会话；</li>
+<li>授予或收回运营身份。</li>
+</ul>
+<p>创建用户时填写登录名、密码和可选显示名称。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>规则</th>
+<th>提示</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>登录名至少 3 个字符</td>
+<td>登录名至少 3 个字符。</td>
+</tr>
+<tr>
+<td>密码至少 12 个字符</td>
+<td>密码至少 12 个字符。</td>
+</tr>
+<tr>
+<td>邮箱不能重复</td>
+<td>这个邮箱已经有账号。</td>
+</tr>
+<tr>
+<td>至少保留一名在任平台运营者</td>
+<td>至少要保留一名在任平台运营者。</td>
+</tr>
+</tbody></table></div>
+<p>账号状态显示为「在任」「已停用」或「邀请中」。平台角色显示为「平台运营者」或「普通用户」。</p>
+<p>账号停用后不能登录。页面提示：「这个账号已停用。」吊销会话后，对方需要重新登录。</p>
+<p>本地开发种子密码 <code>123456</code> 短于生产创建规则。生产环境创建用户时必须使用至少 12 个字符的密码。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/31b-ops-users.png" alt="用户管理"></figure>
+<p><em>用户管理列出姓名、邮箱、身份和状态。运营者可新建用户，并对在任账号执行操作。</em></p>
+<h2 id="133-工作区管理">13.3 工作区管理</h2>
+<p>路径：<code>/operations/workspaces</code>。</p>
+<p>运营者创建工作区时填写编号、名称、说明，并指定初始管理员。编号唯一，保存为大写，例如 <code>BDTEAM</code>。工作区代码已被使用时，更换编号。页面提示：「工作区代码已被使用。」</p>
+<p>归档后，成员不能在侧栏切换到该工作区。恢复后重新可见。</p>
+<p>工作区创建后，项目仍由该工作区内的项目管理员继续创建。运营者不必、也不应默认进入项目科学数据。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/31c-ops-workspaces.png" alt="工作区管理"></figure>
+<p><em>运营侧工作区管理列出编号、管理员、成员数和状态。可新建、归档或恢复工作区。</em></p>
+<h2 id="134-查阅授权">13.4 查阅授权</h2>
+<p>路径：<code>/operations/grants</code>。</p>
+<p>当运营者需要查看某个工作区时：</p>
+<ol>
+<li>选择目标工作区。已归档工作区不会出现在可选列表中。</li>
+<li>填写理由，8 到 500 个字。</li>
+<li>选择时长，1 到 8 小时。</li>
+<li>签发授权。</li>
+</ol>
+<p>成功后提示：「已签发查阅，有效至 ……」</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>规则</th>
+<th>提示</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>理由长度</td>
+<td>理由需要 8 到 500 个字。</td>
+</tr>
+<tr>
+<td>时长范围</td>
+<td>时长需要在 1 到 8 小时之间。</td>
+</tr>
+</tbody></table></div>
+<p>授权状态为「有效」「已过期」或「已撤销」。授权到期或被撤销后，访问结束。授权用于查阅，不把运营者变成项目科学家。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/31d-ops-grants.png" alt="查阅授权"></figure>
+<p><em>查阅授权列出工作区、理由、到期时间和状态。签发时需填写理由并选择时长。</em></p>
+<h2 id="135-审计">13.5 审计</h2>
+<p>路径：<code>/operations/audit</code>。</p>
+<p>可看到的动作包括：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>动作</th>
+<th>界面文案</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>登录成功 / 失败</td>
+<td>登录成功 / 登录失败</td>
+</tr>
+<tr>
+<td>用户创建、停用、恢复</td>
+<td>创建用户 / 停用用户 / 恢复用户</td>
+</tr>
+<tr>
+<td>密码与会话</td>
+<td>重设密码 / 吊销会话</td>
+</tr>
+<tr>
+<td>运营身份</td>
+<td>授予运营身份 / 收回运营身份</td>
+</tr>
+<tr>
+<td>工作区</td>
+<td>创建工作区 / 归档工作区 / 恢复工作区</td>
+</tr>
+<tr>
+<td>邀请与成员</td>
+<td>发出工作区邀请 / 重发邀请 / 撤销邀请 / 变更工作区成员角色 / 移出工作区成员</td>
+</tr>
+<tr>
+<td>查阅授权</td>
+<td>签发查阅 / 撤销查阅</td>
+</tr>
+</tbody></table></div>
+<p>审计记录只追加。概览页显示最近若干条，完整记录到审计页查看。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/31e-ops-audit.png" alt="审计日志"></figure>
+<p><em>审计日志可按动作、操作者和日期筛选。每条记录可打开详情。</em></p>
+<p>质量中心 <code>/quality/audit</code> 目前展示原型事件，不要把它当成平台审计的同一读取面。</p>
+<h2 id="136-运营者日常检查">13.6 运营者日常检查</h2>
+<ol>
+<li>确认在任运营者数量不少于 1。</li>
+<li>处理停用账号和异常登录。</li>
+<li>按申请创建工作区并指定管理员。</li>
+<li>查阅授权到期后确认已失效。</li>
+<li>需要科学数据时，先签发有理由的限时授权。</li>
+<li>生产环境不要复用开发种子密码。</li>
+</ol>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">12. 工作区与设置</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">14. 常见问题</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#阅读路径与任务地图" data-toc-id="阅读路径与任务地图"> 阅读路径与任务地图 </a><a class="toc-link" href="#131-运营概览" data-toc-id="131-运营概览"> 13.1 运营概览 </a><a class="toc-link" href="#132-用户管理" data-toc-id="132-用户管理"> 13.2 用户管理 </a><a class="toc-link" href="#133-工作区管理" data-toc-id="133-工作区管理"> 13.3 工作区管理 </a><a class="toc-link" href="#134-查阅授权" data-toc-id="134-查阅授权"> 13.4 查阅授权 </a><a class="toc-link" href="#135-审计" data-toc-id="135-审计"> 13.5 审计 </a><a class="toc-link" href="#136-运营者日常检查" data-toc-id="136-运营者日常检查"> 13.6 运营者日常检查 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

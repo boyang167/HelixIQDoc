@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="发起分析、查看任务中心、理解排队与运行状态。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>分析与任务中心 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 06 · 分析与任务中心 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/06-analysis/" aria-current="page"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 06 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 06 </p> <h1>06. 分析与任务中心</h1> <p>发起分析、查看任务中心、理解排队与运行状态。</p> </header> <div class="prose"><p>本章说明如何对一个确定版本发起计算，以及如何在任务中心跟踪进度。</p>
+<h2 id="阅读路径与任务地图">阅读路径与任务地图</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你要做什么</th>
+<th>优先阅读</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>从版本页发起</td>
+<td>6.1～6.2</td>
+<td>进入运行页，状态为排队中或运行中</td>
+</tr>
+<tr>
+<td>查看全部任务</td>
+<td>6.3</td>
+<td>能按分子或运行 ID 找到记录</td>
+</tr>
+<tr>
+<td>判断能不能读结果</td>
+<td>6.4</td>
+<td>能区分已完成、部分完成和失败</td>
+</tr>
+<tr>
+<td>跟踪工作流或批次</td>
+<td>6.5～6.6</td>
+<td>能打开对应运行或批次页</td>
+</tr>
+<tr>
+<td>处理失败</td>
+<td>6.7</td>
+<td>已记录运行 ID 和失败模块</td>
+</tr>
+</tbody></table></div>
+<h2 id="61-从版本页发起">6.1 从版本页发起</h2>
+<ol>
+<li>打开分子版本页。</li>
+<li>确认当前版本号。分析历史版本时，抽屉会提示：「正在分析历史版本，不会改用最新版。」</li>
+<li>点击「发起分析」。没有写权限时，该按钮不出现。</li>
+<li>在右侧抽屉中选择工作流或兼容分析模块。</li>
+<li>确认后跳转到运行页。</li>
+</ol>
+<p>抽屉标题形如：<code>发起分析 · 分子名 · vN</code>。说明文字为：「本次运行将固定使用所选的分子版本和工作流版本。」</p>
+<p>抽屉加载时显示「正在加载可用工作流…」。加载失败时提示「无法加载可用工作流，请稍后重试。」可点击「重试」。</p>
+<h2 id="62-选择工作流">6.2 选择工作流</h2>
+<p>有可用工作流时，抽屉列出「选择工作流」。每条记录显示名称、版本号、说明、是否为「项目默认」、是否「需要人工审核」。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>路径</th>
+<th>何时出现</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>项目已采用工作流</td>
+<td>项目设置中已启用可执行流程</td>
+<td>推荐路径</td>
+</tr>
+<tr>
+<td>直接兼容分析</td>
+<td>项目允许直接分析</td>
+<td>展开「高级兼容分析」后按模块勾选</td>
+</tr>
+<tr>
+<td>无可用工作流</td>
+<td>项目尚未采用流程</td>
+<td>联系管理员启用，然后刷新列表</td>
+</tr>
+</tbody></table></div>
+<p>选择一条流程后，抽屉展示：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>输入类型</td>
+<td>通常为「序列」</td>
+</tr>
+<tr>
+<td>审核要求</td>
+<td>需要人工审核 / 无需人工审核</td>
+</tr>
+<tr>
+<td>分析模块</td>
+<td>本次将执行的模块列表</td>
+</tr>
+</tbody></table></div>
+<p>底部显示「输入 vN · 流程名 vN」。点击「确认并启动」。启动过程中按钮显示「正在启动…」。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/07-launch-assessment.png" alt="选择 Candidate Assessment"></figure>
+<p><em>抽屉标题为「发起分析 · 分子名 · vN」。选中流程后显示输入类型、审核要求和模块列表。未选择时提示「请明确选择一个工作流后再提交。」</em></p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/08-run-started.png" alt="工作流运行排队"></figure>
+<p><em>启动后进入工作流运行页。执行状态先为排队中，节点进度随计算更新。</em></p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/09-run-complete.png" alt="工作流运行完成"></figure>
+<p><em>全部节点完成后，执行状态为已完成，综合结果给出链数、残基数和理论质量。</em></p>
+<p>若项目禁止改选，非默认流程不可选。若没有默认流程，页面提示：「请明确选择一个工作流后再提交。」</p>
+<h3 id="无可用工作流">无可用工作流</h3>
+<p>空状态标题为「当前项目暂无可用工作流」。说明：「请联系项目管理员，在项目设置中启用已发布的工作流。启用后，刷新列表即可继续。」点击「刷新工作流」。</p>
+<p>若提示「本项目未采用当前查看的工作流。请管理员先在项目设置中采用，或改选本项目已启用的流程。」按提示改选或请管理员采用。</p>
+<h3 id="高级兼容分析">高级兼容分析</h3>
+<p>项目允许直接分析时，可展开「高级兼容分析」。页面提示：等电点是 16 套 pKa 表的均值。计算结果不是实验验证。</p>
+<p>默认勾选蛋白默认模块，不含 DNA 工具和按需模块。规划中或尚未接入引擎的目录项不可勾选。点击「运行兼容分析」后进入 <code>/analysis-runs/&lt;运行ID&gt;</code>。</p>
+<p>项目关闭直接分析后，该入口不可用。未知模块会被拒绝。</p>
+<h3 id="提交后的不确定状态">提交后的不确定状态</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>提示</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>项目工作流配置已变化，请重新选择后再提交。</td>
+<td>重新选择流程</td>
+</tr>
+<tr>
+<td>尚未确认是否已创建。可用原请求重试，或到任务中心查看。</td>
+<td>先到任务中心核对，避免重复提交</td>
+</tr>
+<tr>
+<td>同一请求键对应了不同内容。请核对原任务，不要再次提交。</td>
+<td>打开原任务</td>
+</tr>
+<tr>
+<td>工作流启动失败，请确认权限和所选版本后重试。</td>
+<td>检查角色、版本和项目采用</td>
+</tr>
+</tbody></table></div>
+<p>HTTP 提交成功只表示请求被接受。科学失败写在运行或模块状态里。</p>
+<h2 id="63-任务中心">6.3 任务中心</h2>
+<p>路径：<code>/analysis</code>。页面标题「任务中心」，说明为「当前工作区 · 跨项目运行记录」。右上角「＋ 发起任务」会先进入分子库，再选择分子并配置分析。</p>
+<p>任务中心同时列出工作流运行和直接分析。列表只包含当前工作区内你有权访问的项目。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/27-task-center.png" alt="任务中心"></figure>
+<p><em>任务中心按分子、任务、状态和节点进度列出运行。可查看结果、阅读报告或打开任务详情。</em></p>
+<p>旧分析工作台文案仍可用于理解运行元数据：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>区域</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>分析运行 / 进行中 / 链 / 模块 / 警告</td>
+<td>当前列表统计</td>
+</tr>
+<tr>
+<td>运行元数据</td>
+<td>运行 ID、分子、版本、项目、状态、提交时间</td>
+</tr>
+<tr>
+<td>全部分析运行</td>
+<td>搜索并打开某次运行</td>
+</tr>
+<tr>
+<td>「打开工作台」</td>
+<td>进入该运行的结果视图</td>
+</tr>
+</tbody></table></div>
+<p>尚无分析运行时，提示：「请先添加分子、保存版本，并在版本页提交分析。」</p>
+<h2 id="64-运行状态">6.4 运行状态</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>界面文案</th>
+<th>含义</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>queued</code></td>
+<td>排队中</td>
+<td>已接受，等待计算</td>
+<td>等待或稍后刷新</td>
+</tr>
+<tr>
+<td><code>running</code></td>
+<td>运行中</td>
+<td>Worker 正在计算</td>
+<td>等待结束</td>
+</tr>
+<tr>
+<td><code>succeeded</code></td>
+<td>已完成</td>
+<td>所选模块均成功</td>
+<td>阅读结果并归档</td>
+</tr>
+<tr>
+<td><code>partial</code></td>
+<td>部分完成</td>
+<td>有可用结果，但不是全部成功</td>
+<td>先看各模块状态</td>
+</tr>
+<tr>
+<td><code>failed</code></td>
+<td>失败</td>
+<td>关键步骤失败或执行错误</td>
+<td>查看错误后决定是否重跑</td>
+</tr>
+<tr>
+<td><code>cancelled</code></td>
+<td>已取消</td>
+<td>运行被取消</td>
+<td>如需结果，重新发起</td>
+</tr>
+</tbody></table></div>
+<p>计算在后台执行。页面会轮询状态。长时间停在排队中时，请管理员检查 Worker 是否在运行。</p>
+<h2 id="65-工作流运行">6.5 工作流运行</h2>
+<p>从工作流发起的任务进入 <code>/workflow-runs/&lt;运行ID&gt;</code>。页面展示节点状态、人工审核门禁和关联分析。</p>
+<p>人工门禁未决时，下游保持等待。评审人或管理员填写理由并决定后，流程才继续。退回则不继续下游计算。</p>
+<p>工作流运行完成后，可从关联分析进入序列、结构、可开发性和报告视图。每个节点有自己的分析运行。打开某个节点的工作台后，页签只展示该节点对应的模块；要看二硫键或分子量，需进入 Disulfide inference、Isoelectric point 或 CDR liabilities 等对应节点。工作流综合结果会汇总理论质量等关键值。</p>
+<h2 id="66-批次">6.6 批次</h2>
+<p>任务中心或工作流库提供「批量分析」。先选择项目，再选择分子版本。未选项目时提示：「请先选择项目，再批量分析。」</p>
+<p>批次按条目分别执行。每个分子版本是独立条目。批量候选排序不是当前交付重点，当前仍以单分子复核为主。</p>
+<p>批次详情路径：<code>/workflow-batches/&lt;批次ID&gt;</code>。</p>
+<h2 id="67-失败后怎么做">6.7 失败后怎么做</h2>
+<ol>
+<li>打开运行页，记录运行 ID 和失败模块。</li>
+<li>区分输入问题、工具缺失和执行错误。</li>
+<li>输入变更后，追加新版本再分析。</li>
+<li>同一版本因基础设施失败，可由系统按租约恢复；不要手工改旧结果。</li>
+<li>需要评审时，分享运行链接，不要口头转述未归档数字。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>优先判断</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>一直排队中</td>
+<td>Worker 是否在运行</td>
+</tr>
+<tr>
+<td>注释失败，结构和可开发性跳过</td>
+<td>先修输入或注释条件，再重跑</td>
+</tr>
+<tr>
+<td>部分完成</td>
+<td>阅读已完成模块，保留未完成说明</td>
+</tr>
+<tr>
+<td>蛋白序列上的 DNA 模块</td>
+<td>记为不适用，不是失败</td>
+</tr>
+<tr>
+<td>提交后不确定是否创建</td>
+<td>到任务中心按分子和版本查找</td>
+</tr>
+</tbody></table></div>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">05. 分子库与版本</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/07-results/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">07. 阅读分析结果</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#阅读路径与任务地图" data-toc-id="阅读路径与任务地图"> 阅读路径与任务地图 </a><a class="toc-link" href="#61-从版本页发起" data-toc-id="61-从版本页发起"> 6.1 从版本页发起 </a><a class="toc-link" href="#62-选择工作流" data-toc-id="62-选择工作流"> 6.2 选择工作流 </a><a class="toc-link toc-link--3" href="#无可用工作流" data-toc-id="无可用工作流"> 无可用工作流 </a><a class="toc-link toc-link--3" href="#高级兼容分析" data-toc-id="高级兼容分析"> 高级兼容分析 </a><a class="toc-link toc-link--3" href="#提交后的不确定状态" data-toc-id="提交后的不确定状态"> 提交后的不确定状态 </a><a class="toc-link" href="#63-任务中心" data-toc-id="63-任务中心"> 6.3 任务中心 </a><a class="toc-link" href="#64-运行状态" data-toc-id="64-运行状态"> 6.4 运行状态 </a><a class="toc-link" href="#65-工作流运行" data-toc-id="65-工作流运行"> 6.5 工作流运行 </a><a class="toc-link" href="#66-批次" data-toc-id="66-批次"> 6.6 批次 </a><a class="toc-link" href="#67-失败后怎么做" data-toc-id="67-失败后怎么做"> 6.7 失败后怎么做 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

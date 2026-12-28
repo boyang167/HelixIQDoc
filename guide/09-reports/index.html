@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="归档报告、阅读原件、审核修订与导出。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>报告中心与审核 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 09 · 报告中心与审核 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/09-reports/" aria-current="page"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 09 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 09 </p> <h1>09. 报告中心与审核</h1> <p>归档报告、阅读原件、审核修订与导出。</p> </header> <div class="prose"><p>本章说明如何把一次运行变成可交接的报告，以及评审人如何阅读当时归档的原件。</p>
+<h2 id="阅读路径与任务地图">阅读路径与任务地图</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你要做什么</th>
+<th>优先阅读</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>找到已有报告</td>
+<td>9.1</td>
+<td>打开 <code>/reports/&lt;报告ID&gt;</code></td>
+</tr>
+<tr>
+<td>从运行生成报告</td>
+<td>9.2</td>
+<td>报告绑定该运行</td>
+</tr>
+<tr>
+<td>阅读并导出</td>
+<td>9.3、9.6</td>
+<td>能下载 JSON，并在可用时下载 PDF</td>
+</tr>
+<tr>
+<td>处理待审事项</td>
+<td>9.4</td>
+<td>审核意见已记录</td>
+</tr>
+<tr>
+<td>分子改版后交接</td>
+<td>9.5</td>
+<td>旧报告仍可阅读，新版本已重新分析</td>
+</tr>
+</tbody></table></div>
+<h2 id="91-报告中心">9.1 报告中心</h2>
+<p>路径：<code>/reports</code>。列表展示你有权阅读的归档报告。报告号和运行号分开。打开报告进入 <code>/reports/&lt;报告ID&gt;</code>。</p>
+<p>比较入口：<code>/reports/compare</code>。用于对照已保存结果，不会重新计算。</p>
+<p>工作台「近期活动」也可切到「归档报告」。有错误记录时，操作显示「阅读错误记录」。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/16-report-center.png" alt="报告中心"></figure>
+<p><em>报告中心按分子、版本、运行状态和归档时间列出报告。工作流运行和分析运行会分别生成归档记录。</em></p>
+<h2 id="92-从运行生成报告">9.2 从运行生成报告</h2>
+<ol>
+<li>打开已完成或部分完成的运行。</li>
+<li>进入报告页签。</li>
+<li>生成或打开绑定该运行的报告。</li>
+<li>需要交付时，按审核修订导出 PDF。</li>
+</ol>
+<p>自动报告对每个来源唯一。报告恰好属于一个分析运行或一个工作流运行。</p>
+<p>部分完成的运行也可以归档。阅读时必须同时保留未完成模块的说明。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/14-run-reports.png" alt="运行报告页"></figure>
+<p><em>分析运行的报告页可打开已生成报告，或下载 JSON。工作流完成后，报告中心还会出现绑定该工作流运行的归档报告。</em></p>
+<h2 id="93-阅读报告">9.3 阅读报告</h2>
+<p>报告页眉为「HELIXIQ / 归档分析报告」，标题为「分子名 · 分析报告」。</p>
+<p>阅读时按这个顺序：</p>
+<ol>
+<li>确认报告绑定的分子版本和运行 ID。</li>
+<li>查看运行状态和各模块状态。</li>
+<li>阅读数值、证据和限制。</li>
+<li>需要核对原件时，打开报告来源 JSON。</li>
+</ol>
+<p>报告阅读页通常包含：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分区</th>
+<th>看什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>分子视图 / 概览</td>
+<td>分子名、版本、运行状态</td>
+</tr>
+<tr>
+<td>审核摘要</td>
+<td>本次需要关注的结论和限制</td>
+</tr>
+<tr>
+<td>证据</td>
+<td>方法、数值和适用条件</td>
+</tr>
+<tr>
+<td>方法与溯源</td>
+<td>输入、算法版本、参考数据和清单</td>
+</tr>
+</tbody></table></div>
+<p>读取原件会校验权限和摘要。原件缺失或校验失败时，系统停止展示，不会用最新结果顶替。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/15-archived-report.png" alt="归档分析报告首页"></figure>
+<p><em>归档报告页眉为「HELIXIQ / 归档分析报告」，并显示分子版本、工作流运行号和审核状态。</em></p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/15e-report-mw.png" alt="归档报告评审摘要"></figure>
+<p><em>评审摘要给出理论平均分子质量 145.36 kDa、推断二硫键数 16、理论等电点 8.01，并列出不适用的 DNA 模块。</em></p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/15d-report-disulfide.png" alt="二硫键推断模块明细"></figure>
+<p><em>报告中的二硫键推断模块写明推断二硫键数 16，并保留规则推断、非实验配对的适用范围。</em></p>
+<p>常见提示：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>提示</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>找不到报告或已归档的 JSON 文件。</td>
+<td>报告不存在，或当前账号无权阅读</td>
+</tr>
+<tr>
+<td>此报告没有已归档的 JSON 文件。</td>
+<td>原件尚未生成或已缺失</td>
+</tr>
+<tr>
+<td>逐残基编号见归档 JSON。</td>
+<td>打印视图不展开全部残基明细</td>
+</tr>
+</tbody></table></div>
+<h2 id="94-审核与复核">9.4 审核与复核</h2>
+<p>路径：<code>/reviews</code>。页面标题「审核与复核」，说明：「待审核任务进入原审核节点，已完成的任务可复核证据。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/27b-reviews.png" alt="审核与复核"></figure>
+<p><em>审核与复核页分成可审核和可复核结果。没有待办时，可审核区提示当前没有需要处理的事项。</em></p>
+<p>页面分两块：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>区块</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>可审核</td>
+<td>进入仍待决定的审核节点</td>
+</tr>
+<tr>
+<td>可复核结果</td>
+<td>阅读已完成任务的证据</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>可做</th>
+<th>不可做</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>评审人</td>
+<td>阅读授权项目内的输入和报告，填写审核意见</td>
+<td>改序列、发起分析</td>
+</tr>
+<tr>
+<td>科学家</td>
+<td>发起分析，查看自己的运行</td>
+<td>把预测改成实验确认</td>
+</tr>
+<tr>
+<td>管理员</td>
+<td>管理成员，处理审核</td>
+<td>改写已归档报告</td>
+</tr>
+</tbody></table></div>
+<p>工作流人工门禁未决时，下游保持等待。审核人填写理由后选择通过或退回。退回则不继续下游计算。</p>
+<p>审核人可以记录判断。审核不能把「预测」改成「实验确认」。</p>
+<h2 id="95-版本变化后">9.5 版本变化后</h2>
+<p>分子改成下一版后：</p>
+<ul>
+<li>旧报告仍可阅读；</li>
+<li>新版本显示尚未分析；</li>
+<li>必须对新版本重新发起分析。</li>
+</ul>
+<p>不要把旧报告中的数值直接套到新序列上。拷贝数变化同样需要新版本和新分析。</p>
+<h2 id="96-导出与交接">9.6 导出与交接</h2>
+<p>报告页提供：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>下载 JSON</td>
+<td>下载绑定该报告的归档原件</td>
+</tr>
+<tr>
+<td>下载 PDF</td>
+<td>PDF 已就绪时可下载；有审核修订时文件名带修订号</td>
+</tr>
+<tr>
+<td>重试生成 PDF</td>
+<td>PDF 生成失败时只重试该修订</td>
+</tr>
+<tr>
+<td>打印另存为 PDF</td>
+<td>PDF 重试仍失败时的备用方式</td>
+</tr>
+</tbody></table></div>
+<p>PDF 是交付修订。PDF 生成失败时，只重试该修订，不改写 JSON 原件。</p>
+<p>交给评审人或合作方时，提供：</p>
+<ul>
+<li>报告链接或导出文件；</li>
+<li>分子版本；</li>
+<li>运行 ID；</li>
+<li>主要限制说明。</li>
+</ul>
+<h2 id="97-报告阅读检查清单">9.7 报告阅读检查清单</h2>
+<ol>
+<li>报告号、运行号、分子版本三者对得上。</li>
+<li>运行状态不是失败。部分完成时，未完成模块已单独说明。</li>
+<li>每个引用的数值都有单位、方法和限制。</li>
+<li>原件可以打开，摘要校验通过。</li>
+<li>评审人看到的是同一次不可变运行。</li>
+</ol>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">08. 工作流</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">10. 算法中心</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#阅读路径与任务地图" data-toc-id="阅读路径与任务地图"> 阅读路径与任务地图 </a><a class="toc-link" href="#91-报告中心" data-toc-id="91-报告中心"> 9.1 报告中心 </a><a class="toc-link" href="#92-从运行生成报告" data-toc-id="92-从运行生成报告"> 9.2 从运行生成报告 </a><a class="toc-link" href="#93-阅读报告" data-toc-id="93-阅读报告"> 9.3 阅读报告 </a><a class="toc-link" href="#94-审核与复核" data-toc-id="94-审核与复核"> 9.4 审核与复核 </a><a class="toc-link" href="#95-版本变化后" data-toc-id="95-版本变化后"> 9.5 版本变化后 </a><a class="toc-link" href="#96-导出与交接" data-toc-id="96-导出与交接"> 9.6 导出与交接 </a><a class="toc-link" href="#97-报告阅读检查清单" data-toc-id="97-报告阅读检查清单"> 9.7 报告阅读检查清单 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

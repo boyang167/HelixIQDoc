@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="手册说明与阅读指引。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>HelixIQ 用户使用手册 · 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input" checked> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span>  <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>前言</span> </nav> <header class="doc-head"> <p class="eyebrow"> Preface </p> <h1>HelixIQ 用户使用手册</h1> <p>手册说明与阅读指引。</p> </header> <div class="prose"><p>本手册面向 HelixIQ 的日常使用者：项目科学家、评审人、工作区管理员、质量样本管理员与平台运营者。
+它按「我该在哪里、点哪个按钮、字段怎么填、状态是什么意思」组织，配合当前界面文案编写。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/02-overview.png" alt="登录后的工作台"></figure>
+<p><em>登录后默认进入工作台。后续章节的截图均来自当前 HelixIQ 界面。</em></p>
+<ul>
+<li>默认访问地址：部署环境 <code>http://&lt;主机&gt;:3000</code>；本地开发为 <a href="http://localhost:3001">http://localhost:3001</a></li>
+<li>建议入口：登录后进入 <strong>工作台</strong> <code>/overview</code></li>
+<li>本地开发账号（仅开发环境）：用户名 <code>admin</code>，密码 <code>123456</code>。种子脚本同时准备工作区 <code>INTERNAL</code>（内部研发）和项目 <code>LOCAL</code></li>
+<li>后端接口前缀：<code>/api/v1</code>。集成方以部署环境的接口文档为准</li>
+</ul>
+<h2 id="阅读口径">阅读口径</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>口径</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>已接入</td>
+<td>页面、操作和后台数据路径已经存在，结果写入服务端</td>
+</tr>
+<tr>
+<td>演示</td>
+<td>界面可打开，结果停在示例或浏览器会话，不进入正式审批或客户交付</td>
+</tr>
+<tr>
+<td>规划</td>
+<td>官方模板或入口已占位，当前不能启动</td>
+</tr>
+</tbody></table></div>
+<p>质量中心首页会显示「算法质量中心 · 管理员演示，不执行正式审批或写入服务端。」这句话描述的是首页演示卡片。样本管理、评测数据集校验与冻结已经接入真实数据。阅读质量中心时，先看第 11 章的口径表。</p>
+<h2 id="建议阅读顺序">建议阅读顺序</h2>
+<ol>
+<li>第一次使用：第 1～3 章，再按第 2 章走通一次候选评估。</li>
+<li>日常分析：第 4～7 章。</li>
+<li>流程、报告与质量：第 8～11 章。</li>
+<li>管理与排障：第 12～16 章。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你是谁</th>
+<th>优先阅读</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第一次登录的科学家</td>
+<td>第 2 章</td>
+<td>保存一个分子版本，并完成一次候选评估</td>
+</tr>
+<tr>
+<td>日常做分析的科学家</td>
+<td>第 5～7 章</td>
+<td>能按模块阅读结果，并知道哪些结论必须带限制</td>
+</tr>
+<tr>
+<td>项目管理员</td>
+<td>第 4、8 章</td>
+<td>成员已加入，项目已采用可执行工作流</td>
+</tr>
+<tr>
+<td>评审人</td>
+<td>第 7、9 章</td>
+<td>能打开同一运行或归档报告，并填写审核意见</td>
+</tr>
+<tr>
+<td>工作区管理员</td>
+<td>第 11、12 章</td>
+<td>样本已核验，数据集可校验并冻结</td>
+</tr>
+<tr>
+<td>平台运营者</td>
+<td>第 13 章</td>
+<td>账号、工作区、查阅授权和审计可独立完成</td>
+</tr>
+</tbody></table></div>
+<h2 id="科学结果怎么读">科学结果怎么读</h2>
+<p>科学结果必须连同方法、版本和限制一起阅读。理论分子量、规则二硫键、CDR 基序命中都不是实验测定。</p>
+<p>对外引用一个结果时，同时给出：</p>
+<ol>
+<li>分子版本；</li>
+<li>分析方法与算法版本；</li>
+<li>数值及单位；</li>
+<li>适用条件；</li>
+<li>主要限制。</li>
+</ol>
+<p>没有数值时，先看模块状态，再判断是未运行、不适用、失败，还是运行后无匹配。未执行的检查不会显示成通过。</p>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <span class="doc-pager__spacer"></span> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">01. 产品概览</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#阅读口径" data-toc-id="阅读口径"> 阅读口径 </a><a class="toc-link" href="#建议阅读顺序" data-toc-id="建议阅读顺序"> 建议阅读顺序 </a><a class="toc-link" href="#科学结果怎么读" data-toc-id="科学结果怎么读"> 科学结果怎么读 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

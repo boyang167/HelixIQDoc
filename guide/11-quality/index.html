@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="样本管理、FASTA、审核、修订、数据集校验与冻结。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>算法质量中心 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 11 · 算法质量中心 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/11-quality/" aria-current="page"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 11 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 11 </p> <h1>11. 算法质量中心</h1> <p>样本管理、FASTA、审核、修订、数据集校验与冻结。</p> </header> <div class="prose"><p>本章面向工作区管理员。质量中心回答的是：<strong>某个算法版本凭什么用于这项任务</strong>。它管理参考资料和评测基准，不替代分子报告。</p>
+<p>入口：应用切换进入 <code>/quality</code>。当前工作区角色必须是 <code>admin</code>。</p>
+<h2 id="阅读路径与任务地图">阅读路径与任务地图</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你要做什么</th>
+<th>优先阅读</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>判断哪些页面是真实能力</td>
+<td>11.1、11.5</td>
+<td>不会把演示结论发给客户</td>
+</tr>
+<tr>
+<td>登记并核验样本</td>
+<td>11.2</td>
+<td>样本状态变为已核验</td>
+</tr>
+<tr>
+<td>用样本给项目建档</td>
+<td>11.3</td>
+<td>新分子带有参考快照</td>
+</tr>
+<tr>
+<td>建立可复现基准</td>
+<td>11.4</td>
+<td>数据集已冻结，并留下发布版本</td>
+</tr>
+</tbody></table></div>
+<h2 id="111-质量概览">11.1 质量概览</h2>
+<p>首页路径 <code>/quality</code>，导航名「我的工作」，页面标题「我的质量工作」。右上角可「返回研发工作台」。</p>
+<p>首页提示：「算法质量中心 · 管理员演示，不执行正式审批或写入服务端。」首页优先卡片、待核验样本快捷入口和评估类页面属于演示。不要把首页上的候选版本、对照版本或「阻塞发布」当成正式发布结论。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/29-quality-home.png" alt="质量中心首页"></figure>
+<p><em>质量中心首页标题为「我的质量工作」，并提示管理员演示。数据准备卡片分别进入样本、参考样本和已冻结基准。</em></p>
+<p>首页快捷入口：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>卡片</th>
+<th>进入</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>待核验样本</td>
+<td><code>/quality/reviews</code></td>
+<td>演示</td>
+</tr>
+<tr>
+<td>参考样本</td>
+<td><code>/quality/registry</code></td>
+<td>已接入</td>
+</tr>
+<tr>
+<td>已冻结基准</td>
+<td><code>/quality/datasets</code></td>
+<td>已接入</td>
+</tr>
+</tbody></table></div>
+<p>评估、对比、发布类卡片若标记为演示，不计入真实统计。</p>
+<h2 id="112-样本管理">11.2 样本管理</h2>
+<p>路径：<code>/quality/registry</code>。页面标题「样本管理」，说明：「管理构建体、序列来源与审核记录」。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>筛选</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>总样本数</td>
+<td>当前工作区样本</td>
+</tr>
+<tr>
+<td>草稿</td>
+<td>可编辑，尚未提交审核</td>
+</tr>
+<tr>
+<td>待审核</td>
+<td>已提交，审核期间不可编辑</td>
+</tr>
+<tr>
+<td>已核验</td>
+<td>可作为数据集和建档来源</td>
+</tr>
+<tr>
+<td>已驳回</td>
+<td>可编辑主数据，保存后回到草稿</td>
+</tr>
+</tbody></table></div>
+<p>搜索框占位为「搜索样本 ID、抗体名称或格式」。列表还可按状态筛选，并显示序列链、来源和 SHA-256。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/29b-quality-registry.png" alt="样本管理"></figure>
+<p><em>样本管理按总数、草稿、待审核、已核验和已驳回汇总。已核验样本可继续用于数据集和建档。</em></p>
+<p>样本库为空时，管理员可点击「初始化 17 个 Registry」，载入本地参考登记。初始化只用于准备工作区样本库，不代替后续审核。</p>
+<h3 id="登记样本">登记样本</h3>
+<ol>
+<li>点击「＋ 添加样本」。</li>
+<li>填写样本 ID，例如 <code>AB001</code>，以及名称、格式等主数据。</li>
+<li>点击「创建草稿」。</li>
+</ol>
+<p>样本 ID 重复时创建失败。</p>
+<h3 id="导入登记信息与-FASTA">导入登记信息与 FASTA</h3>
+<p>管理员还可以通过导入菜单：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>入口</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>本地导入</td>
+<td>批量导入 CSV / JSON 样本信息</td>
+</tr>
+<tr>
+<td>导入 FASTA</td>
+<td>导入序列及来源信息</td>
+</tr>
+</tbody></table></div>
+<p>本地导入只接受 UTF-8 编码的 <code>.csv</code> 或 <code>.json</code>。失败时提示：「本地导入失败。请使用 UTF-8 编码的 .csv 或 .json，并核对表头与必填列。」</p>
+<p>导入 FASTA 的步骤：</p>
+<ol>
+<li>打开目标样本，或从导入菜单选择「导入 FASTA」。</li>
+<li>粘贴或选择本地 FASTA。</li>
+<li>填写来源数据库、编号、版本、检索日期、链接、文献、许可证。</li>
+<li>提交导入。</li>
+</ol>
+<p>Header、链类型、序列字符和来源字段不符合规范时，导入失败。修订序列时只填写序列，可换行，不要加入 FASTA 标题、空格或位置编号。尚未导入 FASTA 时，详情页提示：「尚未导入 FASTA。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/29c-quality-sample.png" alt="样本详情"></figure>
+<p><em>样本详情展示主数据、已核验状态和 FASTA 序列。来源与许可证信息与序列分开保存。</em></p>
+<h3 id="提交审核">提交审核</h3>
+<p>草稿和待审核样本需分开处理。勾选同一状态的样本后，可点击「批量提交审核」。单条记录也可在详情页点击「提交审核」。</p>
+<p>提交后进入待审核，审核期间不可编辑。审核须填写说明。说明为空时，「驳回」和「核验通过」不可用。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>核验通过 / 批量通过</td>
+<td>样本变为已核验</td>
+</tr>
+<tr>
+<td>驳回 / 批量驳回</td>
+<td>样本变为已驳回</td>
+</tr>
+</tbody></table></div>
+<h3 id="编辑与修订">编辑与修订</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>当前状态</th>
+<th>可做</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>草稿</td>
+<td>编辑基本信息、序列、来源</td>
+</tr>
+<tr>
+<td>已驳回</td>
+<td>编辑后保存，回到草稿，可重新提交审核</td>
+</tr>
+<tr>
+<td>已核验</td>
+<td>基本信息锁定；序列变更走「新建修订」</td>
+</tr>
+<tr>
+<td>待审核</td>
+<td>审核期间不可编辑</td>
+</tr>
+</tbody></table></div>
+<p>已核验样本修订会生成新版本，例如 <code>AB001-V2</code>，旧版本被替代。基本信息与序列修订分开保存。切换编辑类型前请先保存或恢复原值。修订必须填写原因。</p>
+<p>修订失败时提示：「修订失败。请检查序列、来源及版本是否仍为最新。」草稿或已驳回记录才可编辑主数据；否则提示：「样本更新失败。草稿或已驳回记录才可编辑主数据。」</p>
+<h2 id="113-从样本到分子">11.3 从样本到分子</h2>
+<p>已核验样本可用于项目建档。建档创建新分子版本，并保存当时的参考快照。样本后续修订不会改写已经建档的分子版本。</p>
+<p>未通过样本核验的记录，项目侧可以查看登记资料，不可用于参考建档。</p>
+<p>项目科学家也可把指定版本提名到质量中心，形成质量草稿，再走审核。</p>
+<h2 id="114-评测数据集">11.4 评测数据集</h2>
+<p>路径：<code>/quality/datasets</code>。页面说明：「选择验证样本、运行完整性校验，并冻结为可追溯的 Dataset Release。」</p>
+<p>还没有数据集时，页面提示：「还没有评测数据集。创建草案，选择本次评测需要的能力和样本。系统会检查序列、参考标注和实验依据。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/29d-quality-datasets.png" alt="评测数据集列表"></figure>
+<p><em>评测数据集按草案、校验完成和已冻结筛选。右上角可创建数据集草案。</em></p>
+<h3 id="创建草案">创建草案</h3>
+<ol>
+<li>点击「创建数据集草案」。</li>
+<li>填写数据集名称和评测目的。</li>
+<li>至少选择一项评测能力：链类型识别、结构域边界、CDR 标注、IMGT 编号。</li>
+<li>至少选择一个已核验样本。可按样本 ID、抗体名称、格式或靶点搜索。</li>
+<li>保存草案。此时不会自动启动评测。</li>
+</ol>
+<p>缺少必填项时，页面提示：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>提示</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>请填写数据集名称</td>
+<td>补全名称</td>
+</tr>
+<tr>
+<td>请填写评测目的</td>
+<td>补全目的</td>
+</tr>
+<tr>
+<td>请至少选择一项评测能力</td>
+<td>勾选能力</td>
+</tr>
+<tr>
+<td>请至少选择一个已核验样本</td>
+<td>选择已核验样本</td>
+</tr>
+</tbody></table></div>
+<h3 id="校验与冻结">校验与冻结</h3>
+<ol>
+<li>打开数据集。草案状态显示「检查数据完整性」。说明：「检查序列、参考标注和实验依据。校验不会启动评测。」</li>
+<li>点击「运行数据集校验」。</li>
+<li>校验通过后，状态变为已校验，页面显示「确认发布版本」。</li>
+<li>填写发布版本，点击「冻结版本」。</li>
+<li>冻结后显示「已冻结 · 版本号」，并保留清单校验值 SHA-256。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>含义</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>草案</td>
+<td>可调整样本范围</td>
+<td>运行校验</td>
+</tr>
+<tr>
+<td>已校验</td>
+<td>完整性检查通过</td>
+<td>冻结</td>
+</tr>
+<tr>
+<td>已冻结</td>
+<td>样本范围固定，可供后续评测引用</td>
+<td>不再改写</td>
+</tr>
+</tbody></table></div>
+<p>冻结失败时，确认校验已通过且版本号未被使用。页面提示：「冻结失败，请确认校验已通过且版本号未被使用。」缺少实验真值会留下警告，不会被写成已经验证。</p>
+<p>校验结果会区分已核验、部分覆盖、待核验、未知、不适用和已驳回。有阻断项时显示「校验未通过」；没有阻断项时显示「校验完成」。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/29e-quality-dataset.png" alt="数据集草案"></figure>
+<p><em>草案详情可运行数据集校验。序列、参考标注和实验依据分开统计，校验不会启动评测。</em></p>
+<h2 id="115-演示页">11.5 演示页</h2>
+<p>以下页面可以打开，但当前是演示或示例，不能当作已交付能力：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>路径</th>
+<th>页面</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/quality/reviews</code></td>
+<td>参考审核 / 注释审核演示队列</td>
+</tr>
+<tr>
+<td><code>/quality/assessments</code></td>
+<td>版本评估</td>
+</tr>
+<tr>
+<td><code>/quality/benchmarks</code></td>
+<td>评测运行</td>
+</tr>
+<tr>
+<td><code>/quality/comparisons/...</code></td>
+<td>版本对比</td>
+</tr>
+<tr>
+<td><code>/quality/releases/...</code></td>
+<td>版本与发布检查</td>
+</tr>
+<tr>
+<td><code>/trust/algorithms</code></td>
+<td>已交付报告 / 算法可信度报告</td>
+</tr>
+<tr>
+<td><code>/quality/audit</code></td>
+<td>来源与审计，展示原型事件</td>
+</tr>
+</tbody></table></div>
+<p>演示页上的创建、审批或发布动作停在浏览器会话或示例数据。样本与数据集的真实动作写入服务端审计。平台运营审计在 <code>/operations/audit</code> 阅读。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/29f-quality-reviews-demo.png" alt="参考审核演示页"></figure>
+<p><em>参考审核页当前展示演示队列。页面上的审核决定不能当作正式样本核验结果。</em></p>
+<h2 id="116-质量中心不要做的事">11.6 质量中心不要做的事</h2>
+<ul>
+<li>用一份分子报告证明算法在所有抗体上普遍准确。</li>
+<li>把演示页上的评估结论发给客户。</li>
+<li>把未核验样本放进冻结数据集。</li>
+<li>在冻结后继续改同一版本的样本范围。需要变化时，创建新的数据集版本。</li>
+<li>把质量中心首页的演示提示理解成「样本管理也没有写入服务端」。样本管理和数据集校验冻结已经接入。</li>
+</ul>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">10. 算法中心</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">12. 工作区与设置</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#阅读路径与任务地图" data-toc-id="阅读路径与任务地图"> 阅读路径与任务地图 </a><a class="toc-link" href="#111-质量概览" data-toc-id="111-质量概览"> 11.1 质量概览 </a><a class="toc-link" href="#112-样本管理" data-toc-id="112-样本管理"> 11.2 样本管理 </a><a class="toc-link toc-link--3" href="#登记样本" data-toc-id="登记样本"> 登记样本 </a><a class="toc-link toc-link--3" href="#导入登记信息与-FASTA" data-toc-id="导入登记信息与-FASTA"> 导入登记信息与 FASTA </a><a class="toc-link toc-link--3" href="#提交审核" data-toc-id="提交审核"> 提交审核 </a><a class="toc-link toc-link--3" href="#编辑与修订" data-toc-id="编辑与修订"> 编辑与修订 </a><a class="toc-link" href="#113-从样本到分子" data-toc-id="113-从样本到分子"> 11.3 从样本到分子 </a><a class="toc-link" href="#114-评测数据集" data-toc-id="114-评测数据集"> 11.4 评测数据集 </a><a class="toc-link toc-link--3" href="#创建草案" data-toc-id="创建草案"> 创建草案 </a><a class="toc-link toc-link--3" href="#校验与冻结" data-toc-id="校验与冻结"> 校验与冻结 </a><a class="toc-link" href="#115-演示页" data-toc-id="115-演示页"> 11.5 演示页 </a><a class="toc-link" href="#116-质量中心不要做的事" data-toc-id="116-质量中心不要做的事"> 11.6 质量中心不要做的事 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

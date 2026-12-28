@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="工作流库、模板、草稿、发布、项目采用与批次入口。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>工作流 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 08 · 工作流 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/08-workflows/" aria-current="page"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 08 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 08 </p> <h1>08. 工作流</h1> <p>工作流库、模板、草稿、发布、项目采用与批次入口。</p> </header> <div class="prose"><p>本章说明如何查找、编辑、发布并在项目中采用工作流。图可以编辑；对用户真正可执行的，是已适配且通过支持检查的组合。</p>
+<h2 id="阅读路径与任务地图">阅读路径与任务地图</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你要做什么</th>
+<th>优先阅读</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>找到可运行流程</td>
+<td>8.1～8.2</td>
+<td>库中出现已发布且项目已采用的流程</td>
+</tr>
+<tr>
+<td>从模板创建草稿</td>
+<td>8.3</td>
+<td>进入编辑页</td>
+</tr>
+<tr>
+<td>编辑并发布</td>
+<td>8.4～8.5</td>
+<td>出现不可变版本</td>
+</tr>
+<tr>
+<td>让成员能选到该流程</td>
+<td>8.6</td>
+<td>版本页发起分析时能看到它</td>
+</tr>
+<tr>
+<td>发起并跟踪</td>
+<td>8.7～8.8</td>
+<td>运行页能看到节点状态</td>
+</tr>
+</tbody></table></div>
+<h2 id="81-工作流库">8.1 工作流库</h2>
+<p>路径：<code>/workflows</code>。页面标题「工作流管理」。右上角「新建工作流」打开创建抽屉。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>页签</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>工作流库</td>
+<td>搜索名称、标识或项目，查看采用版本与最近发布</td>
+</tr>
+<tr>
+<td>模板</td>
+<td>使用官方模板</td>
+</tr>
+<tr>
+<td>我的工作</td>
+<td>草稿、收藏、发布请求和最近使用</td>
+</tr>
+<tr>
+<td>审批与审计</td>
+<td>发布审批与授权审计</td>
+</tr>
+</tbody></table></div>
+<p>搜索框提示为「搜索工作流名称、标识或项目」。常用筛选：来源（官方 / 工作区 / 项目）、项目、状态。没有可写项目时，页面提示：「当前没有可写项目，无法新建工作流。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/17-workflow-library.png" alt="工作流库"></figure>
+<p><em>工作流库列出官方流程和项目草稿。Candidate Assessment 已由 1 个项目采用，最新发布为 v2。</em></p>
+<p>点击一条流程后，右侧打开「工作流预览」，可查看采用情况、最新发布、节点顺序和最近运行，再进入「查看详情」或「发起分析」。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/17b-workflow-preview.png" alt="工作流预览"></figure>
+<p><em>预览抽屉显示 Candidate Assessment 的采用项目、v2 版本、节点顺序和最近一次曲妥珠单抗运行。</em></p>
+<p>库中常见标记：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>标记</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>未采用</td>
+<td>当前项目尚未采用。请先在项目设置中添加</td>
+</tr>
+<tr>
+<td>未发布</td>
+<td>还只有草稿</td>
+</tr>
+<tr>
+<td>已停用</td>
+<td>该版本不能用于新运行</td>
+</tr>
+<tr>
+<td>已归档</td>
+<td>历史运行保留。项目仍需单独采用</td>
+</tr>
+<tr>
+<td>待审批</td>
+<td>已提交发布请求</td>
+</tr>
+</tbody></table></div>
+<p>「我的工作」路径为 <code>/workflows/work</code>，汇总草稿、收藏、我提交的发布请求、待我审批和最近使用。页面提示：「显示当前工作区内你有权查看的全部记录，不受项目选择限制。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/18b-workflow-work.png" alt="我的工作"></figure>
+<p><em>我的工作列出待继续编辑的草稿，以及最近运行过的 Candidate Assessment。</em></p>
+<p>审批与审计路径为 <code>/workflows/governance</code>，只显示你有权查看的工作流事件。当前没有发布请求时，列表显示「暂无请求」。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/18c-workflow-governance.png" alt="审批与审计"></figure>
+<p><em>审批与审计分为发布审批和审计记录。没有待处理请求时显示「暂无请求」。</em></p>
+<h2 id="82-官方模板">8.2 官方模板</h2>
+<p>模板页签路径：<code>/workflows?view=templates</code>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模板</th>
+<th>库中名称</th>
+<th>模板页名称</th>
+<th>当前口径</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>candidate-assessment</code></td>
+<td>Candidate Assessment</td>
+<td>候选分子评估</td>
+<td>可用。序列输入 · 需要人工审核。使用后生成独立的项目草稿</td>
+</tr>
+<tr>
+<td><code>expression-design</code></td>
+<td>Expression Design</td>
+<td>表达设计</td>
+<td>规划中。表达设计审核流程</td>
+</tr>
+<tr>
+<td><code>host-engineering</code></td>
+<td>Host Engineering</td>
+<td>宿主工程</td>
+<td>规划中。宿主工程审核流程</td>
+</tr>
+<tr>
+<td><code>sequence-release</code></td>
+<td>Sequence Release</td>
+<td>序列放行</td>
+<td>规划中。序列放行审核流程</td>
+</tr>
+</tbody></table></div>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/18-workflow-templates.png" alt="官方模板"></figure>
+<p><em>候选分子评估标记为可用，可点「使用模板」。表达设计、宿主工程和序列放行标记为规划中，「使用模板」不可用。</em></p>
+<p>可执行模板可复制到当前项目，生成独立草稿。规划模板只说明未来能力，不能启动。页面提示：「官方规划模板，运行条件尚未满足。」</p>
+<h2 id="83-新建工作流">8.3 新建工作流</h2>
+<p>点击「新建工作流」，或打开 <code>/workflows/new</code>。右侧抽屉标题为「新建工作流」。</p>
+<ol>
+<li>选择「保存到项目」。</li>
+<li>选择起点：「从空白开始」或「候选分子评估」。</li>
+<li>填写工作流名称、唯一标识（小写字母、数字或短横线）和用途说明。名称示例：「项目初审」。</li>
+<li>点击「创建并编辑」。</li>
+</ol>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/19-workflow-new.png" alt="新建工作流"></figure>
+<p><em>新建工作流抽屉要求先选保存项目和起点，再填写名称、唯一标识和用途说明。</em></p>
+<p>标识重复或格式不正确时，页面提示「填写名称和未使用的小写标识」。创建失败时提示：「创建失败，请检查标识是否重复。」</p>
+<p>从模板创建时，只有已具备执行能力的模板可复制。</p>
+<h2 id="84-编辑草稿">8.4 编辑草稿</h2>
+<p>路径：<code>/workflows/&lt;工作流ID&gt;/edit</code>。页眉显示「编辑草稿 · 草稿 rN」。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>保存草稿</td>
+<td>保存当前修订</td>
+</tr>
+<tr>
+<td>验证</td>
+<td>检查图结构、节点和连线</td>
+</tr>
+<tr>
+<td>试运行</td>
+<td>用当前草稿做一次试跑</td>
+</tr>
+<tr>
+<td>发布 Workflow</td>
+<td>生成不可变版本</td>
+</tr>
+<tr>
+<td>添加节点</td>
+<td>算法、人工审核、子流程</td>
+</tr>
+<tr>
+<td>连线</td>
+<td>强依赖、弱依赖、条件、审核</td>
+</tr>
+<tr>
+<td>撤销 / 重做</td>
+<td>回退或恢复画布操作</td>
+</tr>
+</tbody></table></div>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/20-workflow-editor.png" alt="工作流编辑器"></figure>
+<p><em>编辑器左侧是可添加节点，中间是画布，右侧显示适用范围。未选中节点时，属性区提示选择节点查看属性。</em></p>
+<p>编辑器分三个区域：节点列表、画布、属性。未选中节点时，属性区提示：「选择节点查看属性，点击连线编辑依赖。」选中节点后，可查看输入、参数、输出和调试。</p>
+<p>算法目录仅显示 production 算法。没有匹配项时提示：「没有匹配的 production 算法。」参数必须是有效 JSON 对象；否则提示：「参数必须是有效的 JSON object；当前内容未写入草稿。」</p>
+<p>子流程需在参数中填写已发布版本的 <code>workflow_version_id</code>，最大深度 3。图必须无环。形成循环时提示：「Workflow 必须是无环图，当前连接形成了循环。」连接引用了不存在的节点时提示：「连接引用了不存在的节点。」</p>
+<p>条件边可按前置科学状态选择：成功、部分完成、失败、跳过、不适用。</p>
+<p>草稿状态显示为「未保存」「已保存」或「草稿 rN」。草稿被其他人更新时，页面提示：「草稿已被其他人更新，请刷新后再保存。」离开未保存草稿前会确认：「草稿尚未保存，确定离开？」</p>
+<p>只读流程会提示：「此 Workflow 为只读。」</p>
+<h2 id="85-发布与版本">8.5 发布与版本</h2>
+<p>发布后版本不可改写。详情页可查看：</p>
+<ul>
+<li>概览、版本、项目使用、关联运行、审计；</li>
+<li>比较版本（不比较画布坐标）；</li>
+<li>复制为新流程；</li>
+<li>停用版本或归档定义。</li>
+</ul>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/21-workflow-detail.png" alt="工作流详情概览"></figure>
+<p><em>Candidate Assessment 详情页展示流程概览、适用范围、最新发布 v2，以及 Local development 已采用并启用。</em></p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/21b-workflow-versions.png" alt="工作流版本历史"></figure>
+<p><em>版本页列出不可变版本。Candidate Assessment 当前有 v1 与 v2，并可比较版本。</em></p>
+<p>提交复核前需要填写变更说明。页面提示：「提交复核前需要填写变更说明。」项目发布策略可以是直接发布或独立复核。</p>
+<p>停用或归档前，先核对可见项目影响。停用确认文案：「停用后将阻止新运行。当前可见采用项目数：N」。归档确认文案：「归档后不能再用于新运行。当前可见采用项目数：N」。历史运行保留。项目仍需单独采用新版本。</p>
+<p>未能读取影响范围时，页面提示：「未能读取影响范围，不能视为零个项目。」</p>
+<p>首次发布没有基线版本。比较版本时选择基线版本和对比版本。</p>
+<h2 id="86-项目采用">8.6 项目采用</h2>
+<p>工作流发布后，还要在项目「分析与工作流」中采用，成员才能在版本页选到它。未采用时，库中会显示「未采用」，并提示先在项目设置中添加。</p>
+<p>路径：<code>/projects/&lt;项目ID&gt;/settings/workflows</code>。页面标题为「项目名 / 分析与工作流」。已采用列表显示采用版本、最新发布版本和启用状态。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/22-project-workflow-settings.png" alt="项目采用工作流"></figure>
+<p><em>Local development 已采用 Candidate Assessment v2，状态为启用。下方可设置是否允许直接兼容分析，以及发布策略。</em></p>
+<p>采用后，项目可把它设为某类分子的默认流程，并决定是否允许改选。详见第 4.5 节。</p>
+<h2 id="87-发起与跟踪">8.7 发起与跟踪</h2>
+<ol>
+<li>在工作流详情点击「发起分析」。</li>
+<li>选择项目、分子和版本。页面提示：「选择项目与分子版本后，按适用性确认流程。」</li>
+<li>按适用性确认流程。</li>
+<li>在 <code>/workflow-runs/&lt;运行ID&gt;</code> 跟踪节点。</li>
+<li>遇到人工审核时，由评审人或管理员填写理由并决定。退回则不继续下游计算。</li>
+</ol>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/23-workflow-launch.png" alt="从工作流发起分析"></figure>
+<p><em>详情页「发起分析」打开右侧抽屉，依次选择项目、分子和版本。</em></p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/24-workflow-run.png" alt="工作流运行完成"></figure>
+<p><em>曲妥珠单抗 v1 的 Candidate Assessment v2 运行完成后，执行状态为已完成，节点 13 / 13，综合结果给出理论质量 145.36 kDa。</em></p>
+<p>关联运行标题形如：<code>分子名 · 输入 vN　流程名 vN</code>。还没有使用该流程的运行时，显示「还没有使用该流程的运行。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/21c-workflow-runs.png" alt="关联运行"></figure>
+<p><em>关联运行列出使用该流程的历史记录。本次演示的 Trastuzumab · 输入 v1 出现在列表底部。</em></p>
+<h2 id="88-批量分析">8.8 批量分析</h2>
+<p>工作流库提供「批量分析」。未选择项目时，页面提示「先选择项目」。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/25-workflow-batch-hint.png" alt="批量分析先选择项目"></figure>
+<p><em>工作流库在全部项目视图下点击「批量分析」，会提示先选择项目。</em></p>
+<p>选定项目后，入口会带到分子库。勾选同一项目下的分子版本，再点「批量分析」。抽屉会固定已选版本，并列出可执行流程。默认不一致时不预选流程，需要明确选择后再「提交批次」。每个分子版本作为独立条目执行。自动化规则在项目设置中配置，默认关闭。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/25-workflow-batch.png" alt="批量分析抽屉"></figure>
+<p><em>分子库勾选版本后打开批量分析抽屉。本次预检显示 Candidate Assessment 可执行 1，并提示部分分子没有共同默认流程。</em></p>
+<h2 id="89-常见阻塞">8.9 常见阻塞</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>无法新建工作流</td>
+<td>确认当前有可写项目</td>
+</tr>
+<tr>
+<td>模板不能复制</td>
+<td>该模板仍是规划中</td>
+</tr>
+<tr>
+<td>发布后版本页仍选不到</td>
+<td>到项目设置中采用该版本</td>
+</tr>
+<tr>
+<td>验证失败</td>
+<td>检查环、悬空连线和参数 JSON</td>
+</tr>
+<tr>
+<td>草稿冲突</td>
+<td>刷新后再保存</td>
+</tr>
+<tr>
+<td>停用失败</td>
+<td>先改绑仍引用该流程的默认规则</td>
+</tr>
+<tr>
+<td>批量分析提示先选择项目</td>
+<td>在工作流库顶部选定项目后再进入</td>
+</tr>
+</tbody></table></div>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">07. 阅读分析结果</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">09. 报告中心与审核</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#阅读路径与任务地图" data-toc-id="阅读路径与任务地图"> 阅读路径与任务地图 </a><a class="toc-link" href="#81-工作流库" data-toc-id="81-工作流库"> 8.1 工作流库 </a><a class="toc-link" href="#82-官方模板" data-toc-id="82-官方模板"> 8.2 官方模板 </a><a class="toc-link" href="#83-新建工作流" data-toc-id="83-新建工作流"> 8.3 新建工作流 </a><a class="toc-link" href="#84-编辑草稿" data-toc-id="84-编辑草稿"> 8.4 编辑草稿 </a><a class="toc-link" href="#85-发布与版本" data-toc-id="85-发布与版本"> 8.5 发布与版本 </a><a class="toc-link" href="#86-项目采用" data-toc-id="86-项目采用"> 8.6 项目采用 </a><a class="toc-link" href="#87-发起与跟踪" data-toc-id="87-发起与跟踪"> 8.7 发起与跟踪 </a><a class="toc-link" href="#88-批量分析" data-toc-id="88-批量分析"> 8.8 批量分析 </a><a class="toc-link" href="#89-常见阻塞" data-toc-id="89-常见阻塞"> 8.9 常见阻塞 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

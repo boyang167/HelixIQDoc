@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="工作区切换、成员邀请、个人设置与语言。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>工作区与设置 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 12 · 工作区与设置 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/10-algorithms/"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/12-workspace/" aria-current="page"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 12 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 12 </p> <h1>12. 工作区与设置</h1> <p>工作区切换、成员邀请、个人设置与语言。</p> </header> <div class="prose"><p>本章说明工作区如何划分协作边界，以及个人设置里能改什么。</p>
+<h2 id="121-工作区是什么">12.1 工作区是什么</h2>
+<p>工作区是顶层研发容器，用于组织划分，与计费无关。项目访问仍按项目成员控制。被邀请进入工作区，不等于自动获得全部项目权限。</p>
+<p>路径：</p>
+<ul>
+<li>全部工作区 <code>/settings/workspaces</code></li>
+<li>新建工作区 <code>/settings/workspaces/new</code></li>
+<li>工作区设置 <code>/settings/workspaces/&lt;工作区ID&gt;</code></li>
+<li>工作区总设置 <code>/settings</code></li>
+</ul>
+<p>全部工作区页说明：「用于组织划分，与计费无关。成员被邀请后可切换工作区；项目访问仍按项目成员控制。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/30b-workspaces.png" alt="全部工作区"></figure>
+<p><em>全部工作区列出名称、编号、角色和状态。可搜索，也可显示已归档工作区。</em></p>
+<p>工作区由平台运营者创建，并指定初始管理员。普通成员看不到可用的创建入口，或会看到「工作区由平台运营者创建。」</p>
+<p>本地开发种子工作区编号为 <code>INTERNAL</code>，名称为「内部研发」。</p>
+<h2 id="122-切换工作区">12.2 切换工作区</h2>
+<ol>
+<li>打开设置中的工作区切换。</li>
+<li>选择目标工作区。</li>
+<li>确认项目列表、分子库、任务中心和报告中心已切换到新上下文。</li>
+</ol>
+<p>归档后的工作区从切换器隐藏。你尚未加入任何工作区时，列表为空，页面提示「你尚未加入任何工作区。」需要联系运营者。</p>
+<p>没有权限或工作区不存在时，提示：「你没有权限或该工作区不存在。」加载失败时提示：「无法加载工作区数据」。</p>
+<p>工作区列表可按名称或编号搜索，也可显示已归档工作区。</p>
+<h2 id="123-工作区资料与成员">12.3 工作区资料与成员</h2>
+<p>工作区管理员可以：</p>
+<ul>
+<li>编辑名称和说明。编号创建后不可改。页面提示：「编号 XXX（创建后不可改）」。</li>
+<li>按对方登录邮箱邀请成员。</li>
+<li>调整成员角色：管理员或成员。</li>
+<li>重发或撤销邀请。</li>
+<li>归档、恢复工作区。删除前须无项目。</li>
+</ul>
+<p>成员区说明：「跨工作区协作：受邀用户可切换到此工作区；项目权限仍须在项目内单独授予」。</p>
+<p>若邮箱尚未注册，系统会创建「邀请中」占位账号，并返回一次性初始密码。该密码只在本次响应中可见，需安全转发。成功提示形如：「已创建占位账号并邀请。一次性初始密码（请安全转发）：……」</p>
+<p>已注册邮箱邀请成功时提示：「已邀请成员加入此工作区」。</p>
+<p>仅工作区管理员可编辑资料。页面提示：「仅工作区管理员可编辑资料。」</p>
+<p>归档成功后提示：「工作区已归档，成员将无法在侧栏切换到此工作区。」恢复后提示：「工作区已恢复。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/30c-workspace-detail.png" alt="工作区资料与成员"></figure>
+<p><em>工作区设置可编辑名称和说明，并按邮箱邀请成员。编号创建后不可改。</em></p>
+<p>永久删除前会确认：「确定永久删除此工作区？此操作不可撤销。」删除失败时提示：「删除失败（须先清空项目）」。</p>
+<h2 id="124-个人信息">12.4 个人信息</h2>
+<p>路径：<code>/settings/profile</code>。页面标题「个人信息」。</p>
+<p>可查看：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>显示名称</td>
+<td>来自登录会话</td>
+</tr>
+<tr>
+<td>邮箱</td>
+<td>登录邮箱或登录名</td>
+</tr>
+<tr>
+<td>角色</td>
+<td>系统管理员、科学家或平台运营者</td>
+</tr>
+<tr>
+<td>用户 ID</td>
+<td>当前账号标识</td>
+</tr>
+</tbody></table></div>
+<p>页面说明：「查看登录身份与界面语言。密码修改需由管理员在身份系统中处理。」页脚：「首版本不提供自助改密与头像上传。」</p>
+<p>项目内角色（管理员 / 科学家 / 评审人）和工作区角色（管理员 / 成员）不会全部显示在这一页。项目角色以项目成员页为准。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/30d-profile.png" alt="个人信息"></figure>
+<p><em>个人信息页展示登录身份、用户 ID 和界面语言。密码修改需由管理员处理。</em></p>
+<h2 id="125-语言">12.5 语言</h2>
+<p>界面支持中文和 English。切换后，导航和按钮文案随之变化。科学状态码在接口中保持稳定，界面显示对应中文。</p>
+<h2 id="126-环境信息">12.6 环境信息</h2>
+<p>工作区设置页展示部署模式和前端端口，便于确认当前是本地还是内网部署。页面说明：「内网本地部署 · 首版不含企业 SSO 与计费。」</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/30-settings.png" alt="工作区设置与环境信息"></figure>
+<p><em>工作区总设置展示当前工作区、成员与项目数，以及部署模式和前端端口。</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>本地开发常见值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>部署模式</td>
+<td>Local / 内网</td>
+</tr>
+<tr>
+<td>前端端口</td>
+<td>3001</td>
+</tr>
+</tbody></table></div>
+<p>部署环境前端端口通常为 3000。</p>
+<h2 id="127-常见阻塞">12.7 常见阻塞</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>看不到新建工作区</td>
+<td>请平台运营者创建，并指定你为初始管理员</td>
+</tr>
+<tr>
+<td>切换后看不到项目</td>
+<td>请项目管理员把你加入该项目</td>
+</tr>
+<tr>
+<td>邀请后对方无法登录</td>
+<td>确认一次性初始密码已安全送达，或请运营者重设密码</td>
+</tr>
+<tr>
+<td>无法删除工作区</td>
+<td>先清空该工作区下的项目</td>
+</tr>
+<tr>
+<td>会话过期</td>
+<td>重新登录。默认会话 12 小时</td>
+</tr>
+</tbody></table></div>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">11. 算法质量中心</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">13. 平台运营</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#121-工作区是什么" data-toc-id="121-工作区是什么"> 12.1 工作区是什么 </a><a class="toc-link" href="#122-切换工作区" data-toc-id="122-切换工作区"> 12.2 切换工作区 </a><a class="toc-link" href="#123-工作区资料与成员" data-toc-id="123-工作区资料与成员"> 12.3 工作区资料与成员 </a><a class="toc-link" href="#124-个人信息" data-toc-id="124-个人信息"> 12.4 个人信息 </a><a class="toc-link" href="#125-语言" data-toc-id="125-语言"> 12.5 语言 </a><a class="toc-link" href="#126-环境信息" data-toc-id="126-环境信息"> 12.6 环境信息 </a><a class="toc-link" href="#127-常见阻塞" data-toc-id="127-常见阻塞"> 12.7 常见阻塞 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>

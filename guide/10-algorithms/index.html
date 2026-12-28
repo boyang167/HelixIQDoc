@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="算法中心目录、成熟度、按需模块与适用边界。"><meta id="theme-color" name="theme-color" content="#f5f7fb"><script>
+      {
+        const LIGHT = '#f5f7fb';
+        const DARK = '#0d1422';
+        const initial = localStorage.getItem('helixiq-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', initial === 'dark');
+        document.querySelector('#theme-color')?.setAttribute('content', initial === 'dark' ? DARK : LIGHT);
+      }
+    </script><title>算法中心 · HelixIQ 手册</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/HelixIQDoc/_astro/_slug_.Dpv8rF1B.css"></head> <body> <header class="site-header"> <div class="wrap site-header__inner"> <a class="brand" href="/HelixIQDoc/"> <span class="brand-mark" aria-hidden="true">H</span> <span class="brand-text"> <span class="brand-name">HelixIQ</span> <span class="brand-sub">User Guide</span> </span> </a> <div class="header-actions"> <a class="header-link header-link--hide-sm" href="/HelixIQDoc/#chapters">章节目录</a> <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色模式" title="切换深色模式"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke-linecap="round"></path> <circle cx="12" cy="12" r="3.6"></circle> </svg> </button> </div> </div> </header> <main>  <div class="doc-shell wrap"> <div class="doc-layout"> <nav class="doc-sidebar" aria-label="章节目录"> <div class="doc-sidebar__toggle"> <input type="checkbox" id="doc-nav-toggle" class="doc-sidebar__toggle-input"> <label class="doc-sidebar__toggle-label" for="doc-nav-toggle"> <span>章节目录</span> <span class="doc-sidebar__toggle-current"> 10 · 算法中心 </span> <span class="doc-sidebar__toggle-icon" aria-hidden="true"></span> </label> </div> <p class="doc-sidebar__title">全部章节</p> <ul class="doc-nav"> <li> <a class="doc-nav__link" href="/HelixIQDoc/guide/01-overview/"> <span class="doc-nav__num">01</span> <span>产品概览</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/02-quick-start/"> <span class="doc-nav__num">02</span> <span>快速开始</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/03-workbench/"> <span class="doc-nav__num">03</span> <span>工作台与导航</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/04-projects/"> <span class="doc-nav__num">04</span> <span>项目与成员</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/05-molecules/"> <span class="doc-nav__num">05</span> <span>分子库与版本</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/06-analysis/"> <span class="doc-nav__num">06</span> <span>分析与任务中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/07-results/"> <span class="doc-nav__num">07</span> <span>阅读分析结果</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/08-workflows/"> <span class="doc-nav__num">08</span> <span>工作流</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-nav__num">09</span> <span>报告中心与审核</span> </a> </li><li> <a class="doc-nav__link is-active" href="/HelixIQDoc/guide/10-algorithms/" aria-current="page"> <span class="doc-nav__num">10</span> <span>算法中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-nav__num">11</span> <span>算法质量中心</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/12-workspace/"> <span class="doc-nav__num">12</span> <span>工作区与设置</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/13-operations/"> <span class="doc-nav__num">13</span> <span>平台运营</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/14-faq/"> <span class="doc-nav__num">14</span> <span>常见问题</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/15-glossary/"> <span class="doc-nav__num">15</span> <span>术语表</span> </a> </li><li> <a class="doc-nav__link" href="/HelixIQDoc/guide/16-appendix/"> <span class="doc-nav__num">16</span> <span>附录</span> </a> </li> </ul> </nav> <article class="doc-main"> <nav class="doc-breadcrumb" aria-label="面包屑"> <a href="/HelixIQDoc/">手册</a> <span aria-hidden="true">/</span> <span>第 10 章</span> </nav> <header class="doc-head"> <p class="eyebrow"> Chapter 10 </p> <h1>10. 算法中心</h1> <p>算法中心目录、成熟度、按需模块与适用边界。</p> </header> <div class="prose"><p>本章说明如何在算法中心查看能力目录，以及发起分析时如何选择模块。</p>
+<p>工作台和算法中心当前列出 19 项分析能力。真正执行发生在分析运行或工作流节点中。算法中心用于浏览说明、分组和适用边界。</p>
+<h2 id="101-打开算法中心">10.1 打开算法中心</h2>
+<p>路径：<code>/modules</code>。工作台右上角「浏览全部算法 · 19 项」也进入这里。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/28-algorithms.png" alt="算法中心目录"></figure>
+<p><em>算法中心按分组列出能力卡片。每张卡片显示成熟度、阅读入口和是否可用于工作流。</em></p>
+<p>工作台默认能力与按需能力分开：原有 13 项默认可选；参考复核、黏度描述符、固定条件 IgG1 黏度预测及 MusiteDeep PTM 预测按需启用。</p>
+<p>目录标记不等于当前环境一定可用。缺工具时，对应模块记为未运行。</p>
+<figure class="figure"><img src="/HelixIQDoc/guide-images/28b-algorithm-detail.png" alt="算法详情"></figure>
+<p><em>展开「查看详情」后，可阅读算法标识、版本和适用说明。序列注释依赖 ANARCI · HMMER。</em></p>
+<h2 id="102-目录分组">10.2 目录分组</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>能力</th>
+<th>分组</th>
+<th>阅读要点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>01</td>
+<td>序列注释</td>
+<td>序列与注释</td>
+<td>ANARCI · HMMER。定位可变区、框架区和 CDR</td>
+</tr>
+<tr>
+<td>02</td>
+<td>序列比对与突变</td>
+<td>序列与注释</td>
+<td>对齐序列并标记与参考不同的位置</td>
+</tr>
+<tr>
+<td>03</td>
+<td>二硫键推断</td>
+<td>结构与拓扑</td>
+<td>按配对规则推断，不是实测结构</td>
+</tr>
+<tr>
+<td>04</td>
+<td>分子拓扑</td>
+<td>结构与拓扑</td>
+<td>将链与连接关系表示为拓扑图</td>
+</tr>
+<tr>
+<td>05</td>
+<td>CDR 风险位点</td>
+<td>可开发性与修饰</td>
+<td>基序扫描，不是实验测定</td>
+</tr>
+<tr>
+<td>06</td>
+<td>Fc 变体识别</td>
+<td>抗体工程与参考</td>
+<td>查找已收录特征，不推断实测功能</td>
+</tr>
+<tr>
+<td>07</td>
+<td>ADCC 证据</td>
+<td>抗体工程与参考</td>
+<td>匹配文献记录，不代表细胞活性测定</td>
+</tr>
+<tr>
+<td>08</td>
+<td>等电点</td>
+<td>理化性质</td>
+<td>16 套 pKa 参数估算</td>
+</tr>
+<tr>
+<td>09</td>
+<td>链分类</td>
+<td>序列与注释</td>
+<td>规则与种系判断链类型</td>
+</tr>
+<tr>
+<td>10</td>
+<td>信号肽</td>
+<td>序列与注释</td>
+<td>启发式识别，不代表实验确认</td>
+</tr>
+<tr>
+<td>11</td>
+<td>DNA 复杂度</td>
+<td>DNA 工具</td>
+<td>仅适用于 DNA 输入</td>
+</tr>
+<tr>
+<td>12</td>
+<td>副产物枚举</td>
+<td>结构与拓扑</td>
+<td>列出可能的链组合，不预测实际产率</td>
+</tr>
+<tr>
+<td>13</td>
+<td>DNA 工具与 Tm</td>
+<td>DNA 工具</td>
+<td>翻译 DNA 并估算熔解温度，不适用于蛋白序列</td>
+</tr>
+<tr>
+<td>14</td>
+<td>OAS 参考查询</td>
+<td>抗体工程与参考</td>
+<td>按需。残基频率，不是临床风险概率</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Sapiens 参考复核</td>
+<td>抗体工程与参考</td>
+<td>按需。仅复核已固定的曲妥珠单抗可变域</td>
+</tr>
+<tr>
+<td>16</td>
+<td>NetMHCIIpan 参考复核</td>
+<td>抗体工程与参考</td>
+<td>按需。需已许可的本地安装，不预测患者免疫风险</td>
+</tr>
+<tr>
+<td>17</td>
+<td>黏度描述符</td>
+<td>理化性质</td>
+<td>按需。描述符不等于黏度测量</td>
+</tr>
+<tr>
+<td>18</td>
+<td>IgG1 黏度预测</td>
+<td>理化性质</td>
+<td>按需。仅适用于固定配方的常规单特异性 IgG1</td>
+</tr>
+<tr>
+<td>19</td>
+<td>MusiteDeep PTM 预测</td>
+<td>可开发性与修饰</td>
+<td>按需。仅适用于与固定曲妥珠单抗完整链完全相同的序列</td>
+</tr>
+</tbody></table></div>
+<p>分子量与消光系数作为可开发性常驻输出，不单独占目录编号。</p>
+<h2 id="103-成熟度">10.3 成熟度</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成熟度</th>
+<th>用户侧含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>生产</td>
+<td>可进入工作台默认路径或可执行工作流</td>
+</tr>
+<tr>
+<td>已验证参考</td>
+<td>工作台可选，受参考匹配约束</td>
+</tr>
+<tr>
+<td>报告导入</td>
+<td>限定参考序列复核</td>
+</tr>
+<tr>
+<td>实验性</td>
+<td>试点能力，默认不作为发布节点</td>
+</tr>
+<tr>
+<td>规划 / 停用</td>
+<td>目录占位</td>
+</tr>
+</tbody></table></div>
+<p>工作流编辑器只把 production 算法放进可编排目录。参考与实验算法可以出现在工作台按需选项中，但当前不能作为用户可发布工作流节点执行。缺少适配时，系统返回明确不可用原因。</p>
+<h2 id="104-发起分析时怎么选">10.4 发起分析时怎么选</h2>
+<ol>
+<li>常规候选评估：使用项目采用的 Candidate Assessment 流程，或在允许时勾选默认模块。</li>
+<li>只想看注释：选择序列注释相关能力。后续结构和可开发性依赖注释坐标。</li>
+<li>按需模块：确认输入范围、参考数据和工具条件后再启用。</li>
+<li>核酸检查：仅在输入符合核酸字符时使用 DNA 工具。</li>
+</ol>
+<p>注释失败时，依赖它的分析会跳过并说明原因，不会用另一条链或另一种编号补出结果。</p>
+<p>直接兼容分析时，DNA 工具和按需模块默认不勾选。需要时再单独启用。</p>
+<h2 id="105-按需模块的适用边界">10.5 按需模块的适用边界</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模块</th>
+<th>适用</th>
+<th>不适用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>OAS 参考查询</td>
+<td>已识别可变区的残基频率</td>
+<td>参考未覆盖时标为未知，不是频率为零</td>
+</tr>
+<tr>
+<td>Sapiens 参考复核</td>
+<td>固定参考序列上的氨基酸评分；需本地模型</td>
+<td>任意新候选的通用预测</td>
+</tr>
+<tr>
+<td>NetMHCIIpan 参考复核</td>
+<td>具备授权工具时复核指定片段</td>
+<td>患者免疫风险结论</td>
+</tr>
+<tr>
+<td>MusiteDeep 参考 PTM</td>
+<td>与固定曲妥珠单抗重链或轻链逐字符匹配；原序列坐标从 1 起；公开模型分数取三位小数后严格大于 0.5 才算超过阈值</td>
+<td>按药物名称匹配，或任意新序列</td>
+</tr>
+<tr>
+<td>黏度描述符</td>
+<td>输出描述符</td>
+<td>无训练模型时的带单位黏度</td>
+</tr>
+<tr>
+<td>IgG1 黏度预测</td>
+<td>完整装配证据的成熟人 IgG1，且制剂条件固定为 180 mg/mL、25 °C、pH 5.5、200 mM 盐酸精氨酸</td>
+<td>片段、其他亚型或其他配方</td>
+</tr>
+</tbody></table></div>
+<p>这些模块的输出都是计算或参考复核结果。引用时必须带上适用条件。</p>
+<h2 id="106-工作流里的算法节点">10.6 工作流里的算法节点</h2>
+<p>工作流编辑器只显示 production 算法。添加节点后，在属性中确认算法版本、参数 JSON、输入和输出。</p>
+<p>算法目录未提供静态限制时，属性区提示：「算法目录未提供静态限制；运行限制以结果溯源记录为准。」</p>
+<p>参数规则在发布后只读，运行时不能覆盖已发布参数。</p>
+<h2 id="107-阅读算法结果时">10.7 阅读算法结果时</h2>
+<ol>
+<li>先看该模块是否启用、是否成功。</li>
+<li>再看输入是否落在适用范围内。</li>
+<li>最后引用数值，并带上方法与限制。</li>
+</ol>
+<p>目录中的「有输出」只说明本次运行留下了可阅读记录。它不表示该结果已经过实验验证。</p>
+</div> <nav class="doc-pager" aria-label="章节翻页"> <a class="doc-pager__link" href="/HelixIQDoc/guide/09-reports/"> <span class="doc-pager__eyebrow">← 上一章</span> <span class="doc-pager__title">09. 报告中心与审核</span> </a> <a class="doc-pager__link doc-pager__link--next" href="/HelixIQDoc/guide/11-quality/"> <span class="doc-pager__eyebrow">下一章 →</span> <span class="doc-pager__title">11. 算法质量中心</span> </a> </nav> </article> <aside class="doc-toc" aria-label="本页目录"> <p class="doc-toc__title">本页目录</p> <nav> <a class="toc-link" href="#101-打开算法中心" data-toc-id="101-打开算法中心"> 10.1 打开算法中心 </a><a class="toc-link" href="#102-目录分组" data-toc-id="102-目录分组"> 10.2 目录分组 </a><a class="toc-link" href="#103-成熟度" data-toc-id="103-成熟度"> 10.3 成熟度 </a><a class="toc-link" href="#104-发起分析时怎么选" data-toc-id="104-发起分析时怎么选"> 10.4 发起分析时怎么选 </a><a class="toc-link" href="#105-按需模块的适用边界" data-toc-id="105-按需模块的适用边界"> 10.5 按需模块的适用边界 </a><a class="toc-link" href="#106-工作流里的算法节点" data-toc-id="106-工作流里的算法节点"> 10.6 工作流里的算法节点 </a><a class="toc-link" href="#107-阅读算法结果时" data-toc-id="107-阅读算法结果时"> 10.7 阅读算法结果时 </a> </nav> </aside> <script type="module">const c=[...document.querySelectorAll(".toc-link")];if(c.length>0){const i=new Map(c.map(e=>[decodeURIComponent(e.hash.slice(1)),e])),t=[...document.querySelectorAll(".prose h2[id], .prose h3[id]")].filter(e=>i.has(e.id)),s=e=>{c.forEach(o=>{const n=decodeURIComponent(o.hash.slice(1))===e;o.classList.toggle("is-active",n),n?o.setAttribute("aria-current","location"):o.removeAttribute("aria-current")})};if(t.length>0){s(t[0].id);const e=()=>{const d=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2?t[t.length-1]:t.reduce((l,r)=>r.getBoundingClientRect().top<=120?r:l,t[0]);s(d.id)};e();const o=new IntersectionObserver(e,{rootMargin:"-100px 0px -68% 0px",threshold:[0,1]});t.forEach(n=>o.observe(n)),window.addEventListener("scroll",e,{passive:!0})}}</script> </div> </div>  </main> <footer class="site-footer wrap"> <span>© 2026 HelixIQ · 用户使用手册</span> <span> <a href="/HelixIQDoc/">手册首页</a> </span> </footer> <script type="module" src="/HelixIQDoc/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bwbc6GHv.js"></script> <script type="module">const t="#0d1422",o="#f5f7fb",c=document.querySelector("#theme-toggle");c?.addEventListener("click",()=>{const e=document.documentElement.classList.toggle("dark");localStorage.setItem("helixiq-theme",e?"dark":"light"),document.querySelector("#theme-color")?.setAttribute("content",e?t:o)});</script></body></html>
